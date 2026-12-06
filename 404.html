@@ -1,0 +1,15 @@
+<!doctype html>
+<meta charset="utf-8">
+<script>
+  const repo = '/portfolio-gustavo-2026';
+  const path = location.pathname.startsWith(repo)
+    ? location.pathname.slice(repo.length)
+    : location.pathname;
+  const route = path.replace(/^\/+|\/+$/g, '');
+  const destination = route === 'world'
+    ? '/legacy/world.html'
+    : route === 'classic'
+      ? '/legacy/classic.html'
+      : '/';
+  location.replace(repo + destination + location.search + location.hash);
+</script>
