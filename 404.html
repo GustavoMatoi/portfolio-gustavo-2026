@@ -1,0 +1,7 @@
+<!doctype html>
+<meta charset="utf-8">
+<script>
+  const repo = '/portfolio-gustavo-2026';
+  const path = location.pathname.replace(repo, '') || '/';
+  location.replace(repo + '/' + (path.startsWith('/') ? path.slice(1) : path) + location.search + location.hash);
+</script>
